@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Arte Cheats</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="login-box">
+
+<h1>ARTE CHEATS</h1>
+
+<p id="nomeUsuario">Carregando...</p>
+
+<div class="card">
+
+<h3 style="text-align:center;">💰 Seus Créditos</h3>
+
+<div class="creditos" id="creditos">
+0.00
+</div>
+
+</div>
+
+<div class="card">
+
+<h3 style="text-align:center;margin-bottom:15px;">
+🎟 Escolha sua Key
+</h3>
+
+<button class="key-btn" onclick="solicitarKey('1 Hora',0.20)">
+🟢 KEY 1 HORA
+<br>
+<small>0,20 Créditos</small>
+</button>
+
+<button class="key-btn" onclick="solicitarKey('1 Dia',1.20)">
+🔵 KEY 1 DIA
+<br>
+<small>1,20 Créditos</small>
+</button>
+
+<button class="key-btn" onclick="solicitarKey('3 Dias',1.80)">
+🟠 KEY 3 DIAS
+<br>
+<small>1,80 Créditos</small>
+</button>
+
+<button class="key-btn" onclick="solicitarKey('7 Dias',2.60)">
+🟣 KEY 7 DIAS
+<br>
+<small>2,60 Créditos</small>
+</button>
+
+<button class="key-btn" onclick="solicitarKey('30 Dias',4.55)">
+🔴 KEY 30 DIAS
+<br>
+<small>4,55 Créditos</small>
+</button>
+
+</div>
+
+<div class="card">
+
+<h3 style="text-align:center;">
+📦 Histórico das Solicitações
+</h3>
+
+<div id="chat" class="chat">
+
+</div>
+
+</div>
+
+<input
+type="text"
+id="mensagem"
+placeholder="Digite uma mensagem para o administrador">
+
+<button onclick="enviarMensagem()">
+
+Enviar Mensagem
+
+</button>
+
+<button onclick="location.href='index.html'" style="margin-top:15px;background:#444;">
+
+Sair
+
+</button>
+
+</div>
+
+<script type="module" src="painel.js"></script>
+
+</body>
+</html>

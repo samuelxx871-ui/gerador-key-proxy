@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Arte Cheats - Painel Admin</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="login-box">
+
+<h1>ARTE CHEATS</h1>
+
+<p>PAINEL DO ADMINISTRADOR</p>
+
+<div class="card">
+
+<h2>📊 Estatísticas</h2>
+
+<p><b>👥 Usuários:</b> <span id="totalUsuarios">0</span></p>
+
+<p><b>💰 Créditos no Sistema:</b> <span id="creditosSistema">0</span></p>
+
+<p><b>🔑 Solicitações Pendentes:</b> <span id="pendentes">0</span></p>
+
+</div>
+
+<div class="card">
+
+<h2>👥 Usuários Cadastrados</h2>
+
+<table>
+
+<thead>
+
+<tr>
+
+<th>Usuário</th>
+
+<th>Créditos</th>
+
+<th>Keys</th>
+
+<th>Ações</th>
+
+</tr>
+
+</thead>
+
+<tbody id="listaUsuarios">
+
+</tbody>
+
+</table>
+
+</div>
+
+<div class="card">
+
+<h2>🔑 Solicitações</h2>
+
+<table>
+
+<thead>
+
+<tr>
+
+<th>Usuário</th>
+
+<th>Key</th>
+
+<th>Status</th>
+
+<th>Ação</th>
+
+</tr>
+
+</thead>
+
+<tbody id="listaSolicitacoes">
+
+</tbody>
+
+</table>
+
+</div>
+
+<div class="card">
+
+<h2>💬 Chat do Usuário</h2>
+
+<div
+id="chatAdmin"
+class="chat">
+
+Nenhuma conversa aberta.
+
+</div>
+
+<input
+type="text"
+id="mensagemAdmin"
+placeholder="Digite uma mensagem">
+
+<button onclick="enviarMensagemAdmin()">
+
+Enviar Mensagem
+
+</button>
+
+</div>
+
+<div class="card">
+
+<h2>👤 Criar Usuário</h2>
+
+<button onclick="location.href='cadastro.html'">
+
+Cadastrar Novo Usuário
+
+</button>
+
+</div>
+
+<button
+onclick="location.href='index.html'"
+style="background:#444;margin-top:20px;">
+
+Sair
+
+</button>
+
+</div>
+
+<script type="module" src="admin.js"></script>
+
+</body>
+</html>
